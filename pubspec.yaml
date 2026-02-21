@@ -1,0 +1,70 @@
+name: pomodoro_app
+description: A production-ready Pomodoro Timer app built with Flutter.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Routing
+  auto_route: ^9.2.2
+
+  # Storage
+  shared_preferences: ^2.3.4
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+
+  # Audio
+  just_audio: ^0.9.42
+
+  # Utilities
+  intl: ^0.20.1
+  equatable: ^2.0.5
+  dartz: ^0.10.1
+
+  # UI
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+  # Code Generation
+  build_runner: ^2.4.13
+  freezed: ^2.5.7
+  auto_route_generator: ^9.0.0
+  riverpod_generator: ^2.6.2
+
+  # Testing
+  mocktail: ^1.0.4
+  integration_test:
+    sdk: flutter
+
+  # Code Quality
+  very_good_analysis: ^6.0.0
+
+  # CI/CD
+  flutter_native_splash: ^2.4.3
+  flutter_launcher_icons: ^0.14.2
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/audio/
+    - assets/images/

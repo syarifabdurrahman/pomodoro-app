@@ -1,0 +1,15 @@
+# Font Assets
+
+Roboto font files are automatically loaded via google_fonts package.
+No local font files are required.
+
+If you want to use custom fonts, place them here and update pubspec.yaml:
+```yaml
+flutter:
+  fonts:
+    - family: YourCustomFont
+      fonts:
+        - asset: assets/fonts/YourCustomFont-Regular.ttf
+        - asset: assets/fonts/YourCustomFont-Bold.ttf
+          weight: 700
+```

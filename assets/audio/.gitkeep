@@ -1,0 +1,12 @@
+# Audio Assets
+
+Place your audio files in this directory:
+
+- `notification.mp3` - Sound played when timer completes
+- `work_complete.mp3` - Sound when work session completes
+- `break_complete.mp3` - Sound when break session completes
+
+You can use free sounds from:
+- https://freesound.org/
+- https://www.zapsplat.com/
+- https://pixabay.com/music/sound-effects/
